@@ -13,7 +13,7 @@ export default function Navbar() {
             <div className="nav-links">
                 <Link href="/">Accueil</Link>
                 <Link href="/pokemon">Pokémon</Link>
-                <Link href="/about">À propos</Link>
+                <Link href="/apropos">À propos</Link>
             </div>
 
             <Link href="/pokemon" className="nav-button">

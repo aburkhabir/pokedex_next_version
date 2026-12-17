@@ -1,4 +1,4 @@
-
+1
 export default function AboutPage() {
     return (
         <main className="page-container about">
